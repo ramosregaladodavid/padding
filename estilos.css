@@ -1,0 +1,26 @@
+.formulario{
+    background: red;
+    padding: 20px;
+}
+.formulario-input{
+    padding: 10px;
+    width: 20%;
+}
+.formulario-submit{
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    background-color: yellow;
+    width: 50%;
+}
+.box1{
+    background: blue;
+    height: 150px;
+    width: 90%;
+    margin: 20px;
+}
+.box2{
+    background: skyblue;
+    height: 150px;
+    width: 90%;
+    margin: 20px;
+}
